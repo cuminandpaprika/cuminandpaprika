@@ -1,22 +1,13 @@
-### Hi there 👋
+### Hey, I'm Jack, a Staff Software Engineer 👋
 
-I’m Jack.
+I love to build things. I've been building things ever since I can remember: Lego as a 5-year-old, electronics during my Masters, and most recently, shipping code and distributed systems 🚀.
 
-- 🔭 I’m currently working on building tools to transform software development at ANZ, Melbourne Australia. Alumni of University of Melbourne.
-- 💬 Ask me about craftsmanship, design, cooking, late-night design philosophy and cloudy things. Looking to find the perfect cup of coffee☕.
-- 🌱 On a journey to learn, experience the universe and pursue deep work to create a better version of the world.
+Currently, I'm a Staff Software Engineer at [Mozn](https://www.mozn.sa/), helping shape the [Focal](https://getfocal.ai/) fraud-prevention platform, pathfinding the technologies and architecture we need to stop fraudsters in 50ms ⚡.
 
-<!--
-**cuminandpaprika/cuminandpaprika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Along the way I've helped launch a Cube Sat 🛰️ at [Melbourne Space Program](https://www.melbournespace.com.au/) and built mission-critical onboarding systems at [ANZ Plus](https://www.anz.com.au/plus/) 🏦.
 
-Here are some ideas to get you started:
+I'm fascinated by software craftsmanship, systems thinking, and agentic engineering 🤖.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Looking to find the perfect cup of coffee ☕.
+
+📝 I write at [cuminandpaprika.com](https://www.cuminandpaprika.com/).
